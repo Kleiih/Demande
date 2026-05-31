@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Test Surprise</title>
+</head>
+<body>
+    <h1>Bienvenue !</h1>
+
+    <p>Entre ton nom :</p>
+
+    <input type="text" id="nom" placeholder="Ton nom">
+    <button onclick="afficherMessage()">Valider</button>
+
+    <p id="message"></p>
+
+    <script>
+        function afficherMessage() {
+            let nom = document.getElementById("nom").value;
+            document.getElementById("message").innerHTML =
+                "Bonjour " + nom + " ! La surprise arrive bientôt 🎉";
+        }
+    </script>
+</body>
+</html>
